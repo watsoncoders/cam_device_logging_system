@@ -1,56 +1,5 @@
-<!DOCTYPE html>
-<html lang="he" dir="rtl">
-<head>
-    <meta charset="UTF-8">
-    <title>README – Visitor Snapshot & Tracking System</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-        body {
-            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            margin: 0;
-            padding: 0;
-            background: #0d1117;
-            color: #c9d1d9;
-        }
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 20px 16px 40px;
-        }
-        .markdown-body {
-            background: #0d1117;
-            color: #c9d1d9;
-            line-height: 1.6;
-        }
-        pre {
-            background: #161b22;
-            padding: 16px;
-            border-radius: 6px;
-            overflow: auto;
-        }
-        code {
-            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-        }
-        h1, h2, h3, h4, h5 {
-            color: #ffffff;
-        }
-        hr {
-            border: 0;
-            border-top: 1px solid #30363d;
-            margin: 24px 0;
-        }
-        a { color: #58a6ff; }
-        ul { padding-right: 20px; }
-        blockquote {
-            border-right: 4px solid #30363d;
-            margin: 0 0 16px;
-            padding-right: 12px;
-            color: #8b949e;
-        }
-    </style>
-</head>
-<body>
-<div class="container">
+README – Visitor Snapshot & Tracking System
+   
     <article class="markdown-body">
 <pre><code># Visitor Snapshot & Tracking System (PHP 8.3)
 
